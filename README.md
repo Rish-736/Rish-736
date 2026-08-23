@@ -5,7 +5,7 @@
 
 <!-- Animated typing tagline -->
 <a href="https://github.com/Rish-736">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=ECE%20student%20at%20VIT%20Vellore%20%C2%B7%20B.Tech%202028;Ex-Wiring%20Harness%20Intern%20%40%20Daimler%20Truck;Vice-Captain%2C%20Team%20Ardra%20%E2%80%94%20Autonomous%20Drones;I%20build%20where%20firmware%20meets%20copper." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=ECE%20student%20at%20VIT%20Vellore%20%C2%B7%20B.Tech%202028;Ex-%20Intern%20%40%20Daimler%20Truck;Vice-Captain%2C%20Team%20Ardra%20%E2%80%94%20Autonomous%20Drones;I%20build%20where%20firmware%20meets%20copper." alt="Typing SVG" />
 </a>
 
 <br/>
