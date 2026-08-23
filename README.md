@@ -1,45 +1,31 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Rishit%20Sinha&fontSize=58&fontColor=ffffff&fontAlignY=34&desc=Embedded%20Systems%20%C2%B7%20Automotive%20E%2FE%20%C2%B7%20Autonomous%20UAVs&descSize=19&descAlignY=56" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0b1622,45:0e3a5f,100:16b1e0&height=170&section=header&text=Rishit%20Sinha&fontSize=46&fontColor=eaf6ff&fontAlignY=52&desc=embedded%20systems%20%E2%80%A2%20automotive%20wiring%20%E2%80%A2%20autonomous%20drones&descSize=16&descAlignY=78" />
 
-<!-- Animated typing tagline -->
 <a href="https://github.com/Rish-736">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=ECE+%40+VIT+Vellore+%C2%B7+B.Tech+2028;Ex-Wiring+Harness+Intern+%40+Daimler+Truck;Vice-Captain%2C+Team+Ardra+%E2%80%94+Autonomous+Drones;I+make+silicon%2C+copper+and+carbon+behave." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=16B1E0&center=true&vCenter=true&width=620&lines=ECE+student+at+VIT+Vellore;I+work+where+firmware+meets+copper;drones%2C+trucks%2C+and+the+wiring+in+between" alt="what I do" />
 </a>
 
-<br/>
+<br/><br/>
 
-<!-- Social / contact badges -->
-<a href="https://www.linkedin.com/in/rishit-sinha-126764335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:rishitsinha007@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Rish-736"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=Rish-736&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" />
+<a href="https://www.linkedin.com/in/rishit-sinha-126764335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:rishitsinha007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Rish-736"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
 
 </div>
 
 <!-- ================= ABOUT ================= -->
-## 🛰️ whoami
+## Hi, I'm Rishit
 
-```c
-Engineer rishit = {
-    .field     = "Electronics & Communication Engineering",
-    .school    = "VIT Vellore  ·  B.Tech 2024–2028",
-    .past      = "Summer Intern @ Daimler Truck (DTICI) '26",
-    .role      = "Vice-Captain, Team Ardra — Autonomous Drone Team",
-    .lives_at  = "the seam of firmware, copper and control loops",
-    .collab    = OPEN,   // embedded · automotive · robotics
-};
-```
+I'm an Electronics & Communication Engineering student at VIT Vellore (B.Tech, class of 2028). I like building things that have to work in the real world — where the code, the physics, and the deadline rarely agree.
 
-- 🔌 **Embedded systems** engineer — bare-metal C/C++ on ESP32 / STM32 / Teensy, right down to op-amps and PWM.
-- 🚚 **Automotive E/E**: interned at Daimler Truck rethinking wiring harnesses for Class 8 trucks — CAN / J1939, zonal architecture, automotive Ethernet & TSN.
-- 🚁 **Autonomous UAVs**: ROS2 + PX4 + SLAM in the air, drone swarms and GPS-denied navigation on the ground.
-- 🧠 I like problems where physics, code, and a deadline all disagree — and shipping the thing that works anyway.
-- 📫 Reach me at **rishitsinha007@gmail.com** — always down to talk embedded, robotics, or hardware.
+This past summer I interned at **Daimler Truck's innovation center (DTICI)** in Bengaluru, working on next-generation wiring harnesses for Class 8 trucks. Outside of that, I'm vice-captain of **Team Ardra**, VIT's autonomous drone team, and I spend most of my free time on embedded and robotics projects — usually something involving an ESP32, a motor, and a control loop that needs tuning.
+
+Most of what I do sits somewhere between three things: **embedded firmware**, **automotive electrical/electronic architecture**, and **autonomous UAVs**. Always happy to talk about any of them.
 
 <!-- ================= TECH STACK ================= -->
-## 🧰 Arsenal
+## What I work with
 
 **Languages**
 
@@ -49,14 +35,14 @@ Engineer rishit = {
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 
-**Embedded & Hardware**
+**Embedded & hardware**
 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Teensy 4.1](https://img.shields.io/badge/Teensy_4.1-EE3524?style=flat-square)
 ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-00A98F?style=flat-square&logo=freertos&logoColor=white)
-![PID Control](https://img.shields.io/badge/PID_%26_Motor_Control-4B8BBE?style=flat-square)
+![PID & Motor Control](https://img.shields.io/badge/PID_%26_Motor_Control-4B8BBE?style=flat-square)
 ![Power Electronics](https://img.shields.io/badge/Power_Electronics_%26_Op--Amps-2C5364?style=flat-square)
 
 **Automotive E/E**
@@ -68,7 +54,7 @@ Engineer rishit = {
 ![Automotive Ethernet](https://img.shields.io/badge/100BASE--T1_%2F_TSN-0F2027?style=flat-square)
 ![DFMEA](https://img.shields.io/badge/DFMEA_·_USCAR--2_·_J1455-34495E?style=flat-square)
 
-**Robotics & Autonomy**
+**Robotics & autonomy**
 
 ![ROS2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
 ![PX4](https://img.shields.io/badge/PX4_Autopilot-16b1e0?style=flat-square)
@@ -77,7 +63,7 @@ Engineer rishit = {
 ![Gazebo](https://img.shields.io/badge/Gazebo-FF6600?style=flat-square)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
 
-**Protocols · Design · Tools**
+**Protocols, design & tools**
 
 ![UART/I2C/SPI](https://img.shields.io/badge/UART_·_I2C_·_SPI-555555?style=flat-square)
 ![ESP-NOW](https://img.shields.io/badge/ESP--NOW-E7352C?style=flat-square&logo=espressif&logoColor=white)
@@ -91,76 +77,48 @@ Engineer rishit = {
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 <!-- ================= EXPERIENCE ================= -->
-## 💼 Experience — Daimler Truck (DTICI)
+## Experience
 
-> **Summer Intern, Wiring Harness Engineering · DTICI, Bengaluru · May – July 2026**
+**Summer Intern, Wiring Harness Engineering** — Daimler Truck Innovation Center India (DTICI), Bengaluru · May – July 2026
 
-- 🔬 Led a feasibility study on **Structural Printed Wiring Harness (SPWH)** — replacing sub-1 A Freightliner Cascadia door circuits with silver conductive-ink traces screen-printed onto polypropylene trim.
-- 🧮 Built a **Python net-classification tool** screening 20 door circuits against current, trace-width & thermal limits, then drew the **KiCad** panel schematics and trace layouts.
-- 🔌 Designed **PIM-DT**, a press-contact connector (gold-flashed BeCu C17200 spring fingers on printed pads) — qualified to **USCAR-2 / SAE J1455** with an 8-mode **DFMEA**.
-- 🎤 Presented at an **executive-level design review**, plus a parallel study (**SENTINEL WIRE**) on Al-CNT conductors with self-healing TPU insulation.
+I spent the summer on next-gen wiring harness concepts for Class 8 trucks. The main project was a feasibility study on **Structural Printed Wiring Harness (SPWH)** — replacing sub-1 A Freightliner Cascadia door circuits with silver conductive-ink traces screen-printed straight onto the polypropylene trim. To back it up I wrote a Python tool that screened 20 door circuits against current, trace-width and thermal limits, then drew the panel schematics and trace layouts in KiCad.
+
+I also designed **PIM-DT**, a press-contact connector using gold-flashed BeCu spring fingers on printed pads, qualified it against USCAR-2 / SAE J1455 with a full DFMEA, and ran a side study (**SENTINEL WIRE**) on aluminium-CNT conductors with self-healing insulation. Presented all of it at an executive design review at the end.
 
 <!-- ================= PROJECTS ================= -->
-## 🚀 Featured Projects
+## Things I've built
 
-### 🛰️ [KHOJ](https://github.com/Rish-736/khoj) — Leaderless RF Rescue Swarm
-Finds people invisible to normal search by triangulating the RF signals from their phones. **No leader, no central brain** — agents share signal-strength samples over a mesh and cooperatively climb the gradient toward a phone none of them can see. Kill an agent, its work is re-auctioned in seconds. Verified on **5 ESP32 boards @ 0% packet loss.**
+**[KHOJ](https://github.com/Rish-736/khoj) — a leaderless drone rescue swarm**
+Finds people who are invisible to normal search by triangulating the RF signal from their phone. There's no leader and no central computer — the drones just share signal-strength readings over a mesh and cooperatively home in on a phone none of them can individually see. Kill any drone and its job gets picked up within seconds. Tested on five ESP32 boards with zero packet loss.
+`C++` · `ESP32` · `ESP-NOW mesh` · `Python`
 
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![ESP-NOW](https://img.shields.io/badge/-ESP--NOW_Mesh-E7352C?style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+**[Zonal E/E Architecture Analyzer](https://github.com/Rish-736/zonal-ee-analyzer) — rethinking truck wiring**
+Compares zonal vs. legacy electrical architectures for the Freightliner Cascadia, Western Star 49X and Mercedes-Benz Sprinter, and simulates a time-sensitive-networking scheduler. The interesting result: a ~4500× reduction in worst-case brake-command latency using IEEE 802.1Qbu frame preemption.
+`Python` · `SimPy` · `TSN`
 
-### 🚚 [Zonal E/E Architecture Analyzer](https://github.com/Rish-736/zonal-ee-analyzer) — 4500× Faster Braking
-Models zonal vs. legacy architectures for the Freightliner Cascadia, Western Star 49X & Mercedes-Benz Sprinter, and simulates a **TSN scheduler** proving a **4500× cut in worst-case brake-command latency** via IEEE 802.1Qbu frame preemption.
+**Autonomous indoor navigation stack** *(NIDAR 2026–27)*
+A GPS-denied search drone built on ROS2 Jazzy with PX4 and MAVROS. Got Cartographer 2D SLAM running in simulation, now porting it onto a real 2D-LiDAR quadrotor.
+`ROS2` · `PX4` · `Cartographer SLAM`
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SimPy](https://img.shields.io/badge/-SimPy-2C5364?style=flat-square) ![TSN](https://img.shields.io/badge/-IEEE_802.1Qbu-203A43?style=flat-square)
+**V2V adaptive cruise control**
+Two vehicles talking over ESP-NOW — a follower with ultrasonic ranging and encoder feedback holding a constant time-gap to a lead cart, with predictive braking and a live digital-twin dashboard.
+`Embedded C` · `ESP-NOW`
 
-### 🧭 Autonomous Indoor Navigation Stack — *NIDAR 2026–27*
-A **GPS-denied indoor search UAV** stack on **ROS2 Jazzy** with PX4 SITL & MAVROS. Brought up **Cartographer 2D SLAM** in simulation and porting it to a 2D-LiDAR quadrotor in Gazebo.
+**Gesture-controlled drone controller PCB**
+A full schematic and X-frame PCB in KiCad 9 — ESP32-WROOM-32, four DRV8833 drivers, an MPU-6050 IMU and AMS1117 regulation, all copper-pour routed.
+`KiCad 9` · `PCB design`
 
-![ROS2](https://img.shields.io/badge/-ROS_2-22314E?style=flat-square&logo=ros&logoColor=white) ![PX4](https://img.shields.io/badge/-PX4-16b1e0?style=flat-square) ![SLAM](https://img.shields.io/badge/-Cartographer_SLAM-6A5ACD?style=flat-square)
+**Also on the bench:** a [drone black box](https://github.com/Rish-736/drone-flight-blackbox) (ESP32 flight-data logger), a [micromouse](https://github.com/Rish-736/Maze-Solver-Robot) maze solver (flood-fill + PID), an IoT air-quality monitor (SDS011 + MQ-7 over MQTT), and an ECG amplifier with op-amp front end and BPM extraction.
 
-### 🚗 V2V-Assisted Adaptive Cruise Control
-A two-node distributed system: a follower vehicle (ultrasonic ranging + encoder feedback, closed-loop speed hold) talking to a lead cart over **ESP-NOW**, running constant time-gap predictive braking with a real-time **digital-twin dashboard**.
+<!-- ================= HIGHLIGHTS ================= -->
+## A few highlights
 
-![Embedded C](https://img.shields.io/badge/-Embedded_C-004283?style=flat-square&logo=c&logoColor=white) ![ESP-NOW](https://img.shields.io/badge/-ESP--NOW-E7352C?style=flat-square)
-
-### 🎮 Gesture-Controlled Drone Controller PCB
-Full schematic + X-frame **PCB layout in KiCad 9** around an ESP32-WROOM-32, four DRV8833 drivers, an MPU-6050 IMU and AMS1117 regulation with copper-pour routing.
-
-![KiCad](https://img.shields.io/badge/-KiCad_9-314CB0?style=flat-square&logo=kicad&logoColor=white) ![PCB Design](https://img.shields.io/badge/-PCB_Design-2C3E50?style=flat-square)
-
-### 🧩 Also on the bench
-[**Drone Black Box**](https://github.com/Rish-736/drone-flight-blackbox) (ESP32 flight-data logger) · [**Micromouse**](https://github.com/Rish-736/Maze-Solver-Robot) (flood-fill + PID maze solver) · **IoT Air-Quality Monitor** (SDS011 + MQ-7 over MQTT) · **ECG Amplifier** (op-amp front end + BPM extraction)
-
-<!-- ================= ACHIEVEMENTS ================= -->
-## 🏆 Highlights
-
-- 🥉 **3rd Place, Equinox '26 Hackathon** — built **HAWK-I**, an autonomous drone (S500 frame · Pixhawk 6X · NVIDIA Jetson Orin Nano).
-- 🚁 **Vice-Captain, Team Ardra** (VIT's Autonomous Drone Team) — drive cross-domain technical decisions for **ISDC 2027** and mentor new recruits.
-- 🤖 Member — **RoboVITics** (Design), **IEEE Circuits & Systems Society**, and **Toastmasters VIT**.
-
-<!-- ================= STATS ================= -->
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rish-736&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rish-736&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rish-736&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Rish-736&theme=tokyonight&no-frame=true&column=7&margin-w=8" />
-
-</div>
+- 3rd place at the Equinox '26 hackathon with **HAWK-I**, an autonomous drone (S500 frame, Pixhawk 6X, Jetson Orin Nano).
+- Vice-captain of **Team Ardra**, VIT's autonomous drone team — leading the cross-domain build toward ISDC 2027.
+- Member of RoboVITics (Design), the IEEE Circuits & Systems Society, and Toastmasters VIT.
 
 <!-- ================= FOOTER ================= -->
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" />
-
-⚡ *"Firmware is just physics with a compiler — and a deadline."*
-
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=0:16b1e0,55:0e3a5f,100:0b1622&height=90&section=footer" />
 </div>
