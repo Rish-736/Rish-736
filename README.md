@@ -91,7 +91,7 @@
 <!-- ================= PROJECTS ================= -->
 ## 🚀 Things I've built
 
-### 🛰️ [KHOJ](https://github.com/Rish-736/khoj) — a leaderless drone rescue swarm
+### 🛰️ [KHOJ](https://github.com/Arvoxis/Khoj) — a leaderless drone rescue swarm
 Finds people who are invisible to normal search by triangulating the RF signal off their phone. There's no leader and no central computer — the drones just share signal readings over a mesh and home in together on a phone none of them can see alone. Kill one drone and its job gets picked up in seconds. Tested on **5 ESP32 boards with zero packet loss.**
 
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![ESP-NOW](https://img.shields.io/badge/-ESP--NOW_Mesh-E7352C?style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
