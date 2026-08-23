@@ -3,6 +3,11 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Rishit%20Sinha&fontSize=58&fontColor=ffffff&fontAlignY=34&desc=Embedded%20Systems%20%C2%B7%20Automotive%20E%2FE%20%C2%B7%20Autonomous%20UAVs&descSize=19&descAlignY=56" />
 
+<!-- Animated typing tagline -->
+<a href="https://github.com/Rish-736">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=ECE%20student%20at%20VIT%20Vellore%20%C2%B7%20B.Tech%202028;Ex-Wiring%20Harness%20Intern%20%40%20Daimler%20Truck;Vice-Captain%2C%20Team%20Ardra%20%E2%80%94%20Autonomous%20Drones;I%20build%20where%20firmware%20meets%20copper." alt="Typing SVG" />
+</a>
+
 <br/>
 
 <!-- Social / contact badges -->
@@ -123,6 +128,8 @@ A full schematic and X-frame **PCB in KiCad 9** — ESP32-WROOM-32, four DRV8833
 
 <!-- ================= FOOTER ================= -->
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=560&lines=Thanks%20for%20scrolling%20%E2%80%94%20let's%20build%20something.;Always%20up%20for%20a%20good%20hardware%20problem." alt="Typing SVG" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" />
 
