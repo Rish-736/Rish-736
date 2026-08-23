@@ -124,7 +124,7 @@ A full schematic and X-frame **PCB in KiCad 9** — ESP32-WROOM-32, four DRV8833
 
 - 🥉 **3rd place at Equinox '26** with **HAWK-I**, an autonomous drone (S500 frame · Pixhawk 6X · Jetson Orin Nano).
 - 🚁 **Vice-Captain, Team Ardra** — leading the cross-domain build toward **ISDC 2027** and helping new recruits find their footing.
-- 🤖 Member of **RoboVITics** (Design), the **IEEE Circuits & Systems Society**, and **Toastmasters VIT**.
+
 
 <!-- ================= FOOTER ================= -->
 <div align="center">
