@@ -3,11 +3,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Rishit%20Sinha&fontSize=58&fontColor=ffffff&fontAlignY=34&desc=Embedded%20Systems%20%C2%B7%20Automotive%20E%2FE%20%C2%B7%20Autonomous%20UAVs&descSize=19&descAlignY=56" />
 
-<!-- Animated typing tagline -->
-<a href="https://github.com/Rish-736">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=ECE+student+at+VIT+Vellore+·+B.Tech+2028;Ex-Wiring+Harness+Intern+%40+Daimler+Truck;Vice-Captain%2C+Team+Ardra+—+Autonomous+Drones;I+build+where+firmware+meets+copper." alt="Typing SVG" />
-</a>
-
 <br/>
 
 <!-- Social / contact badges -->
