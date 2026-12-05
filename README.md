@@ -12,6 +12,8 @@
 [![Email](https://img.shields.io/badge/Email-333333?style=flat&logo=gmail&logoColor=white)](mailto:rishitsinha007@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Rish-736)
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:58A6FF,100:0F2027&height=3&section=header" />
+
 </div>
 
 I build embedded systems — mostly things that fly, drive, or have to keep working when something goes wrong. Firmware up close, control loops and signal processing on the side. Comfortable from the schematic to the flight log.
@@ -50,10 +52,6 @@ Spent summer 2026 at **Daimler Truck's innovation center (DTICI), Bengaluru** as
 
 ### Projects
 
-**[gnss-spoof-detect](https://github.com/Rish-736/gnss-spoof-detect)** · Python ⭐
-Catches a UAV being GPS-spoofed by cross-checking the GNSS fix against IMU dead-reckoning and flagging the disagreement with a CUSUM detector. Jump and replay attacks: 100% detection. Clean flight: zero false alarms over 56 minutes. It also openly reports where it *fails* — slow walk-off drift under ~1 m/s slips past — which I'd rather document than hide.
-<!-- image slot: residual/CUSUM plot -->
-
 **[khoj](https://github.com/Rish-736/khoj)** · C++ / Python
 A leaderless drone swarm that finds people by triangulating the RF off their phone — no leader, no central computer. Drones share signal readings over a mesh and converge together; kill one and its job gets re-auctioned in seconds. Verified on 5 ESP32 boards at 0% packet loss.
 
@@ -73,18 +71,12 @@ Two ESP32 "vehicles" over ESP-NOW: the lead broadcasts its braking, the follower
 **[energy-edge-node](https://github.com/Rish-736/energy-edge-node)** · C++ / FreeRTOS
 EcoStruxure-style energy edge node: INA226 power sensing → Modbus-RTU/RS-485 → MQTT dashboard, with demand-response load shedding. ESP32-based industrial IoT.
 
-**[eog-channel-reduction-study](https://github.com/Rish-736/eog-channel-reduction-study)** · Jupyter / PyTorch
-How few electrodes do you actually need to estimate gaze from EOG? Exhaustive + greedy electrode selection on a 16-channel dataset shows the accuracy elbow sits at 2–3 electrodes — ~81% fewer sensors for a small accuracy cost. ExtraTrees/RandomForest vs. a 1-D CNN.
-
-*Also on the bench:* [drone-flight-blackbox](https://github.com/Rish-736/drone-flight-blackbox) (ESP32 crash-data logger) · [Maze-Solver-Robot](https://github.com/Rish-736/Maze-Solver-Robot) (micromouse, flood-fill + PID)
-
 ---
 
 ### A few highlights
 
 - **3rd place, Equinox '26** — built HAWK-I, an autonomous drone (S500 frame, Pixhawk 6X, Jetson Orin Nano).
 - **Vice-Captain, Team Ardra** — leading the cross-domain build toward ISDC 2027 and bringing new recruits up to speed.
-- Member of RoboVITics (Design), IEEE Circuits & Systems Society, and Toastmasters VIT.
 
 ---
 
