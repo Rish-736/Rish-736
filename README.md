@@ -1,10 +1,20 @@
+<div align="center">
+
 # Rishit Sinha
 
-**Electronics & Communication Engineering @ VIT Vellore** · B.Tech, 2024–2028
+**Electronics & Communication Engineering @ VIT Vellore** · B.Tech 2024–2028
+
+<a href="https://github.com/Rish-736">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Embedded%20systems%20%C2%B7%20firmware%20%C2%B7%20control;Autonomous%20UAVs%20%E2%80%94%20ROS2%20%2F%20PX4%20%2F%20SLAM;Automotive%20E%2FE%20%E2%80%94%20CAN%20%C2%B7%20TSN%20%C2%B7%20harness%20design;From%20the%20schematic%20to%20the%20flight%20log" alt="what I work on" />
+</a>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishit-sinha-126764335)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat&logo=gmail&logoColor=white)](mailto:rishitsinha007@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Rish-736)
+
+</div>
 
 I build embedded systems — mostly things that fly, drive, or have to keep working when something goes wrong. Firmware up close, control loops and signal processing on the side. Comfortable from the schematic to the flight log.
-
-[LinkedIn](https://www.linkedin.com/in/rishit-sinha-126764335) · [Email](mailto:rishitsinha007@gmail.com) · [GitHub](https://github.com/Rish-736)
 
 <!-- Optional: drop a real photo/render here for the strongest "this is a hardware person" signal.
      e.g. a 3D render of the gesture-drone PCB, or a bench shot of the swarm.
@@ -75,3 +85,9 @@ How few electrodes do you actually need to estimate gaze from EOG? Exhaustive + 
 - **3rd place, Equinox '26** — built HAWK-I, an autonomous drone (S500 frame, Pixhawk 6X, Jetson Orin Nano).
 - **Vice-Captain, Team Ardra** — leading the cross-domain build toward ISDC 2027 and bringing new recruits up to speed.
 - Member of RoboVITics (Design), IEEE Circuits & Systems Society, and Toastmasters VIT.
+
+---
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1400&color=8B949E&center=true&vCenter=true&width=480&lines=Always%20up%20for%20a%20good%20hardware%20problem.;Let's%20build%20something%20that%20has%20to%20work." alt="sign-off" />
+</div>
